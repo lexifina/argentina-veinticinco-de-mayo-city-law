@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/veinticinco-de-mayo/acts",
+ "path": "argentina/buenos-aires/veinticinco-de-mayo/acts",
+ "acts": 253,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Veinticinco de Mayo (SIBOM)",
+ "name": "Veinticinco de Mayo",
+ "code": "AR-B-VEINTICINCO-DE-MAYO",
+ "language": "es",
+ "coverage": "253 acts, 291 dated versions from 2017-12-21 to 2026-11-04",
+ "history": "in-force",
+ "history_from": "2017-12-21",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Veinticinco de Mayo (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
